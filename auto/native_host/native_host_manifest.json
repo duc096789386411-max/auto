@@ -1,0 +1,9 @@
+{
+  "name": "com.bigseller.fullauto",
+  "description": "BigSeller Full Auto Native Host",
+  "path": "C:\\OrderToolauto\\OrderToolauto\\OrderTool\\native_host\\run_native_host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://edmgpgbjgeeciabalkildjcejanoceee/"
+  ]
+}

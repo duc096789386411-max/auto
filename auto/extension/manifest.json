@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "BigSeller Full Auto",
+  "version": "1.0.0",
+  "description": "Floating button on BigSeller to send captured cURL to local Streamlit app (Full Auto).",
+  "permissions": ["webRequest", "storage", "nativeMessaging"],
+  "host_permissions": ["https://www.bigseller.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.bigseller.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
